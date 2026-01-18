@@ -2,8 +2,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import '../App.css';
 
-// This array holds your project data. 
-// You can easily add more objects here later!
 const projectData = [
   {
     id: 1,
@@ -48,7 +46,7 @@ const Projects = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.2, duration: 0.5 }}
-            whileHover={{ y: -10 }} // Subtle lift on hover
+            whileHover={{ y: -10 }} 
             viewport={{ once: true }}
           >
             <div className="project-info">

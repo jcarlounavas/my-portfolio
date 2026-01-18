@@ -6,8 +6,7 @@ const Footer = () => {
     <footer className="footer">
       <p>© {new Date().getFullYear()} - Built with React & Vite</p>
       <div className="socials">
-        <a href="#">GitHub</a>
-        <a href="#">LinkedIn</a>
+        <a href="https://github.com/jcarlounavas" target='_blank'>GitHub</a>
       </div>
     </footer>
   );
