@@ -18,6 +18,7 @@ const projectData = [
     link: "#"
   },
   {
+    id: 3,  
     title: "------",
     tech: "------, ------, ------",
     description: "------",

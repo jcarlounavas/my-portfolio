@@ -28,7 +28,7 @@ html {
   background-color: var(--bg);
   color: var(--text);
   min-height: 100vh;
-  width: 100vw;
+  width: 100%;
   transition: background-color 0.4s ease, color 0.4s ease;
   font-family: var(--font-main);
   display: flex;
@@ -38,7 +38,6 @@ html {
 main {
   width: 100%;
 }
-
 
 .navbar {
   display: flex;
@@ -79,15 +78,15 @@ main {
 
 
 .hero {
-  height: 100vh;
+  min-height: 100vh;
   width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
   position: relative;
   overflow: hidden;
+  padding-top: 80px;
   background: 
     radial-gradient(circle at center, rgba(59, 130, 246, 0.15) 0%, transparent 70%),
     linear-gradient(rgba(128, 128, 128, 0.12) 1px, transparent 1px),
@@ -103,10 +102,10 @@ main {
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  gap: 4rem;
+  gap: 2rem;
   width: 100%;
   max-width: 1200px;
-  padding: 0 10%;
+  padding: 0 5%;
 }
 
 .hero-text {
@@ -114,9 +113,15 @@ main {
   text-align: left;
 }
 
-.hero-image img {
-  width: 200;
+.hero-image {
+  width: 200px;
   height: auto;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .mask-container {
@@ -152,14 +157,15 @@ main {
 
 .scroll-indicator {
   position: absolute;
-  bottom: 30px;
+  bottom: 16px;
   left: 50%;
-  transform: translateX(-50%, 0%);
+  transform: translate(-50%, 0);
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 10px;
   opacity: 0.6;
+  z-index: 5;
 }
 
 .scroll-indicator span {
@@ -185,7 +191,20 @@ main {
   background-color: var(--accent);
   border-radius: 2px;
 }
+@keyframes scrollWheel {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
 
+.wheel-container {
+  animation: scrollWheel 1.5s infinite;
+}
 
 .about-section {
   padding: 100px 20px;
@@ -342,8 +361,13 @@ main {
   }
 
   .hero-image img {
-    width: 200px;
+    max-width: 100%;
     height: auto;
+    display: block;
+  }
+
+  .scroll-indicator {
+    display: none;
   }
 
   .footer {
