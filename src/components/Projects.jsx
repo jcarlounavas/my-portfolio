@@ -5,10 +5,10 @@ import '../App.css';
 const projectData = [
   {
     id: 1,
-    title: "------",
-    tech: "------, ------, ------",
-    description: "------",
-    link: "#"
+    title: "Quote Generator",
+    tech: "React, JavaScript, CSS",
+    description: "A responsive quote generator app built with React and JavaScript.",
+    link: "https://qoutes-gen.vercel.app/"
   },
   {
     id: 2,
